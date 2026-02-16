@@ -16,14 +16,14 @@ export default function CommentaryFeed({ commentary, loading }) {
 
   const getEventColor = (eventType) => {
     const colors = {
-      six: 'border-purple-500 bg-purple-50',
-      four: 'border-blue-500 bg-blue-50',
-      boundary: 'border-green-500 bg-green-50',
-      wicket: 'border-red-500 bg-red-50',
-      out: 'border-red-500 bg-red-50',
-      goal: 'border-green-500 bg-green-50',
-      penalty: 'border-yellow-500 bg-yellow-50',
-      corner: 'border-blue-500 bg-blue-50',
+      six: 'border-secondary bg-secondary/10',
+      four: 'border-info bg-info/10',
+      boundary: 'border-success bg-success/10',
+      wicket: 'border-error bg-error/10',
+      out: 'border-error bg-error/10',
+      goal: 'border-success bg-success/10',
+      penalty: 'border-warning bg-warning/10',
+      corner: 'border-info bg-info/10',
       general: 'border-base-300 bg-base-100'
     };
     return colors[eventType] || 'border-base-300 bg-base-100';

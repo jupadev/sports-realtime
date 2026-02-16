@@ -4,9 +4,12 @@ import MatchDetail from './components/scoreboard/MatchDetail';
 import BroadcastPanel from './components/admin/BroadcastPanel';
 import Login from './components/admin/Login';
 import { useState } from 'react';
+import useTheme from './hooks/useTheme';
+import ThemeToggle from './components/ui/ThemeToggle';
 
 function App() {
   const [token, setToken] = useState(localStorage.getItem('authToken'));
+  const [theme, setTheme] = useTheme();
 
   const handleLogin = (newToken) => {
     localStorage.setItem('authToken', newToken);
@@ -32,6 +35,7 @@ function App() {
             <Link to="/" className="btn btn-ghost">
               Live Scores
             </Link>
+            <ThemeToggle theme={theme} setTheme={setTheme} />
             {token ? (
               <>
                 <Link to="/admin" className="btn btn-ghost">
