@@ -23,7 +23,7 @@ function App() {
 
   return (
     <Router>
-      <div className="min-h-screen bg-base-200">
+      <div className="min-h-screen bg-base-200 flex flex-col">
         {/* Navbar */}
         <div className="navbar bg-base-100 shadow-lg">
           <div className="flex-1">
@@ -54,15 +54,17 @@ function App() {
         </div>
 
         {/* Routes */}
-        <Routes>
-          <Route path="/" element={<LiveScoreboard />} />
-          <Route path="/match/:matchId" element={<MatchDetail />} />
-          <Route
-            path="/admin"
-            element={token ? <BroadcastPanel token={token} /> : <Login onLogin={handleLogin} />}
-          />
-          <Route path="/login" element={<Login onLogin={handleLogin} />} />
-        </Routes>
+        <main className="flex-1">
+          <Routes>
+            <Route path="/" element={<LiveScoreboard />} />
+            <Route path="/match/:matchId" element={<MatchDetail />} />
+            <Route
+              path="/admin"
+              element={token ? <BroadcastPanel token={token} /> : <Login onLogin={handleLogin} />}
+            />
+            <Route path="/login" element={<Login onLogin={handleLogin} />} />
+          </Routes>
+        </main>
 
         {/* Footer */}
         <footer className="footer footer-center p-4 bg-base-100 text-base-content mt-8">
