@@ -1,0 +1,120 @@
+{
+  "teams": [
+    {
+      "name": "Mumbai Indians",
+      "sport": "cricket",
+      "logo_url": "https://example.com/logos/mi.png"
+    },
+    {
+      "name": "Chennai Super Kings",
+      "sport": "cricket",
+      "logo_url": "https://example.com/logos/csk.png"
+    },
+    {
+      "name": "Royal Challengers Bangalore",
+      "sport": "cricket",
+      "logo_url": "https://example.com/logos/rcb.png"
+    },
+    {
+      "name": "Delhi Capitals",
+      "sport": "cricket",
+      "logo_url": "https://example.com/logos/dc.png"
+    },
+    {
+      "name": "Manchester United",
+      "sport": "football",
+      "logo_url": "https://example.com/logos/mufc.png"
+    },
+    {
+      "name": "Liverpool FC",
+      "sport": "football",
+      "logo_url": "https://example.com/logos/lfc.png"
+    },
+    {
+      "name": "Roger Federer",
+      "sport": "tennis",
+      "logo_url": "https://example.com/logos/federer.png"
+    },
+    {
+      "name": "Rafael Nadal",
+      "sport": "tennis",
+      "logo_url": "https://example.com/logos/nadal.png"
+    }
+  ],
+  "matches": [
+    {
+      "home_team": "Mumbai Indians",
+      "away_team": "Chennai Super Kings",
+      "sport": "cricket",
+      "status": "live",
+      "home_score": 187,
+      "away_score": 145,
+      "current_over": "16.3",
+      "venue": "Wankhede Stadium, Mumbai",
+      "start_time": "2026-02-15T14:00:00Z"
+    },
+    {
+      "home_team": "Royal Challengers Bangalore",
+      "away_team": "Delhi Capitals",
+      "sport": "cricket",
+      "status": "scheduled",
+      "home_score": 0,
+      "away_score": 0,
+      "current_over": null,
+      "venue": "M. Chinnaswamy Stadium, Bangalore",
+      "start_time": "2026-02-15T18:00:00Z"
+    },
+    {
+      "home_team": "Manchester United",
+      "away_team": "Liverpool FC",
+      "sport": "football",
+      "status": "live",
+      "home_score": 2,
+      "away_score": 1,
+      "current_over": "67'",
+      "venue": "Old Trafford, Manchester",
+      "start_time": "2026-02-15T15:00:00Z"
+    },
+    {
+      "home_team": "Roger Federer",
+      "away_team": "Rafael Nadal",
+      "sport": "tennis",
+      "status": "live",
+      "home_score": 2,
+      "away_score": 1,
+      "current_over": "Set 4 - 4:3",
+      "venue": "Wimbledon Centre Court",
+      "start_time": "2026-02-15T15:00:00Z"
+    }
+  ],
+  "commentary": [
+    {
+      "text": "SIX! What a massive hit by Rohit Sharma! The ball sails over the boundary.",
+      "event_type": "six",
+      "over": "16.3",
+      "runs": 6,
+      "is_highlight": true
+    },
+    {
+      "text": "Excellent delivery! Just misses the stumps.",
+      "event_type": "general",
+      "over": "16.2",
+      "runs": 0,
+      "is_highlight": false
+    },
+    {
+      "text": "FOUR! Jadeja finds the gap perfectly, races to the boundary.",
+      "event_type": "boundary",
+      "over": "16.1",
+      "runs": 4,
+      "is_highlight": true
+    },
+    {
+      "text": "GOAL! Rashford scores a brilliant solo goal! United lead 2-1!",
+      "event_type": "goal",
+      "over": "67'",
+      "runs": null,
+      "is_highlight": true
+    }
+  ]
+}
